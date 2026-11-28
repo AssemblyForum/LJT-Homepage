@@ -26,7 +26,7 @@ I graduated from Shanghai Jiao Tong University (SJTU) with a B.Eng. in June 2024
 
 ## Publications
 
-*See the full [publications](/publications/) page.*
+*See the full [publications](publications/) page.*
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** — 2025 (arXiv). *First author.* Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** — 2025 (arXiv). *First author.* Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
