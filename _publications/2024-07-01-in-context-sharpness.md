@@ -6,9 +6,9 @@ permalink: /publication/in-context-sharpness
 excerpt: 'ICML 2024.'
 date: 2024-07-01
 venue: 'ICML 2024'
-citation: 'Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. "In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation." In Proceedings of the 41st International Conference on Machine Learning (ICML), 2024.'
+citation: 'Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. "In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation." International Conference on Machine Learning (ICML 2024).'
 ---
 
 **Authors:** Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
 
-In Proceedings of the 41st International Conference on Machine Learning (ICML 2024).
+International Conference on Machine Learning (ICML 2024).
